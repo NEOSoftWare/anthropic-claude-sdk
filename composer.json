@@ -1,0 +1,27 @@
+{
+    "name": "neosoftware/anthropic-claude-sdk",
+    "version": "2.1.119",
+    "description": "PHP SDK для Claude Agent (Claude Code). Порт пакета @anthropic-ai/claude-agent-sdk (TypeScript).",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2"
+    },
+    "bin": [
+        "bin/install-claude"
+    ],
+    "autoload": {
+        "psr-4": {
+            "Anthropic\\ClaudeAgent\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Anthropic\\ClaudeAgent\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "install-claude": "Anthropic\\ClaudeAgent\\Internal\\BinaryInstaller::install"
+    },
+    "minimum-stability": "stable"
+}
